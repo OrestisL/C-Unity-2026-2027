@@ -9,7 +9,7 @@ public class CooldownIcon : MonoBehaviour
         Loading.fillAmount = 1 - cooldown;
         if (Loading.fillAmount >= 1.0f)
         {
-            Instantiate(ReadyParticle, transform.position, Quaternion.identity, transform);
+            //Instantiate(ReadyParticle, transform.position, Quaternion.identity, transform);
         }
     }
 }
